@@ -1,0 +1,14 @@
+name: JambuScoreboard
+version: '${version}'
+main: com.jambusmp.scoreboard.JambuScoreboard
+api-version: '26.3'
+description: Compact Jambu SMP sidebar scoreboard
+commands:
+  jambuboard:
+    description: Turn the Jambu scoreboard on or off
+    usage: /jambuboard [on|off]
+    permission: jambuscoreboard.use
+permissions:
+  jambuscoreboard.use:
+    description: Allows toggling the scoreboard
+    default: true
