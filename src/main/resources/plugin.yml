@@ -2,13 +2,21 @@ name: JambuScoreboard
 version: '${version}'
 main: com.jambusmp.scoreboard.JambuScoreboard
 api-version: '26.3'
-description: Compact Jambu SMP sidebar scoreboard
+description: Compact Jambu SMP sidebar scoreboard and leaderboard
 commands:
   jambuboard:
     description: Turn the Jambu scoreboard on or off
     usage: /jambuboard [on|off]
     permission: jambuscoreboard.use
+  jambutop:
+    description: Show the Jambu SMP leaderboard
+    usage: /jambutop [achievement|kills|deaths|playtime]
+    aliases: [lb, leaderboard]
+    permission: jambuscoreboard.top
 permissions:
   jambuscoreboard.use:
     description: Allows toggling the scoreboard
+    default: true
+  jambuscoreboard.top:
+    description: Allows viewing the leaderboard
     default: true
